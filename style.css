@@ -1,0 +1,28 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  text-align: center;
+  padding: 40px;
+}
+
+form {
+  background: white;
+  padding: 30px;
+  width: 300px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+button {
+  background: #6366f1;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
